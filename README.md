@@ -76,4 +76,4 @@ Testes manuais feitos pelo autor no Chrome: conversão com a API, carregamento d
 
 - Exercício e referência funcional: DevClub, professor Rodolfo Mori
 - Cotações: Frankfurter
-- Desenvolvido por [marquesdevbr](https://github.com/marquesdevbr), com apoio de IA (Claude) na mentoria e no código
+- Desenvolvido por [marquesdevbr](https://github.com/marquesdevbr)
