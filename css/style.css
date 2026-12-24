@@ -1,0 +1,176 @@
+:root {
+  --ink: #0b1f2a;
+  --mint: #2ee6a6;
+  --paper: #f4f7f5;
+  --white: #ffffff;
+  --error: #b23b08;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 1.25rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+h1,
+.brand-name,
+.result-value {
+  font-family: Sora, system-ui, sans-serif;
+}
+
+.site-header,
+.site-footer {
+  width: 100%;
+  max-width: 60rem;
+}
+.site-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.brand-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+.site-footer {
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+.site-footer a {
+  color: var(--mint);
+}
+
+.converter-container {
+  width: 100%;
+  max-width: 60rem;
+  margin: auto 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+h1 {
+  font-size: clamp(1.6rem, 5vw, 2.25rem);
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.form-fields {
+  display: grid;
+  gap: 0.5rem;
+  border: 0;
+  min-width: 0;
+}
+label {
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+.currency-selector,
+.amount-input,
+.convert-button,
+.swap-button {
+  width: 100%;
+  min-height: 3rem;
+  border-radius: 0.5rem;
+  font: inherit;
+}
+
+.currency-selector,
+.amount-input {
+  padding: 0 0.875rem;
+  border: 2px solid transparent;
+  background: var(--white);
+  color: var(--ink);
+}
+
+.swap-button,
+.convert-button {
+  cursor: pointer;
+  font-weight: 600;
+  transition: filter 0.2s;
+}
+.swap-button {
+  background: transparent;
+  border: 1px solid var(--mint);
+  color: var(--mint);
+  margin-top: 0.75rem;
+}
+.convert-button {
+  background: var(--mint);
+  border: 0;
+  color: var(--ink);
+  margin-top: 1rem;
+}
+.swap-button:hover,
+.convert-button:hover {
+  filter: brightness(1.15);
+}
+.form-fields:disabled button {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+:focus-visible {
+  outline: 3px solid var(--mint);
+  outline-offset: 2px;
+}
+
+.result-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 18rem;
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  background: var(--paper);
+  color: var(--ink);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.currency-flag {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+}
+.result-value {
+  font-size: clamp(1.75rem, 8vw, 2.75rem);
+  font-weight: 700;
+}
+.pulse-line {
+  width: 100%;
+  max-width: 14rem;
+  fill: none;
+  stroke: #0d9f6e;
+  stroke-width: 3;
+}
+.rate-info {
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+.error-message {
+  color: var(--error);
+  font-weight: 600;
+}
+
+@media (min-width: 48rem) {
+  .converter-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3rem;
+  }
+}
